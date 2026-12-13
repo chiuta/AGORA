@@ -1,5 +1,9 @@
 # Jurnal de modificări — AGORA
 
+## Nepublicat (convertor)
+
+- Convertorul leu ↔ euro: rezultatul este anunțat de cititoarele de ecran (`role=status`), Enter în câmpurile „curs” și „sumă” calculează, iar valorile nefinite sunt respinse. Test nou `tests/converter-a11y.test.mjs`.
+
 ## Neversionat — 2026-12-13
 
 - Jurnal de călătorie: importul nu mai dublează intrările identice (țară, dată, notă) și limitează jurnalul la 1000 de intrări
