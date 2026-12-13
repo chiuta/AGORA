@@ -1,5 +1,10 @@
 # Jurnal de modificări — AGORA
 
+## Neversionat — 2026-12-13
+
+- Jurnal de călătorie: importul nu mai dublează intrările identice (țară, dată, notă) și limitează jurnalul la 1000 de intrări
+- Teste: tests/journal-dedupe.test.mjs
+
 ## 2.2.5 — 2026-12-13
 
 Audit adversarial din 13 decembrie 2026.
