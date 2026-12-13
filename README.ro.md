@@ -129,7 +129,7 @@ Jurnal complet: [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Licență
 
-Licența nu este încă declarată.
+Apache-2.0 — vezi [LICENSE](LICENSE).
 
 ## Autor
 
@@ -137,4 +137,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-AGORA este un atlas într-un singur fișier, offline, în limba română, al zonei euro (21 de membri de la aderarea Bulgariei la 1 ianuarie 2026): istorie, instituții, profiluri de țară, România și euro și un ghid al călătorului, cu hartă din plăci, test, glosar și mici calculatoare locale. Fără stocare, fără cereri de rețea, fără permisiuni; jurnalul de călătorie rămâne în memorie și poate fi exportat/importat ca JSON. Faptele-cheie au fost reverificate la 8 octombrie 2026 față de surse BCE, Comisia Europeană și Eurostat; restul conținutului are caracter informativ. Licență nedeclarată încă.
+AGORA este un atlas într-un singur fișier, offline, în limba română, al zonei euro (21 de membri de la aderarea Bulgariei la 1 ianuarie 2026): istorie, instituții, profiluri de țară, România și euro și un ghid al călătorului, cu hartă din plăci, test, glosar și mici calculatoare locale. Fără stocare, fără cereri de rețea, fără permisiuni; jurnalul de călătorie rămâne în memorie și poate fi exportat/importat ca JSON. Faptele-cheie au fost reverificate la 8 octombrie 2026 față de surse BCE, Comisia Europeană și Eurostat; restul conținutului are caracter informativ. Licență: Apache-2.0.

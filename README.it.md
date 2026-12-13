@@ -107,7 +107,7 @@ Scarica `index.html` e aprilo in un browser; funziona senza internet.
 
 ## Licenza
 
-La licenza non è ancora dichiarata.
+Apache-2.0 — vedi [LICENSE](LICENSE).
 
 ## Autore
 
@@ -115,4 +115,4 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 
 ## Riepilogo
 
-AGORA è un atlante offline in un unico file, in lingua rumena, dell'Eurozona (21 membri dall'adesione della Bulgaria il 1° gennaio 2026): storia, istituzioni, profili dei paesi, la Romania e l'euro e una guida del viaggiatore, con mappa a mosaico, quiz, glossario e piccoli calcolatori locali. Nessuna archiviazione, nessuna richiesta di rete, nessun permesso; il diario di viaggio vive in memoria e può essere esportato/importato come JSON. I fatti principali sono stati ricontrollati l'8 ottobre 2026 su fonti della BCE, della Commissione europea e di Eurostat; il resto dei contenuti è informativo. Licenza non ancora dichiarata.
+AGORA è un atlante offline in un unico file, in lingua rumena, dell'Eurozona (21 membri dall'adesione della Bulgaria il 1° gennaio 2026): storia, istituzioni, profili dei paesi, la Romania e l'euro e una guida del viaggiatore, con mappa a mosaico, quiz, glossario e piccoli calcolatori locali. Nessuna archiviazione, nessuna richiesta di rete, nessun permesso; il diario di viaggio vive in memoria e può essere esportato/importato come JSON. I fatti principali sono stati ricontrollati l'8 ottobre 2026 su fonti della BCE, della Commissione europea e di Eurostat; il resto dei contenuti è informativo. Licenza: Apache-2.0.

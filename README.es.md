@@ -109,7 +109,7 @@ Descarga `index.html` y ábrelo en un navegador; funciona sin internet.
 
 ## Licencia
 
-La licencia aún no está declarada.
+Apache-2.0 — véase [LICENSE](LICENSE).
 
 ## Autor
 
@@ -117,4 +117,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumen
 
-AGORA es un atlas sin conexión, en un único archivo y en rumano, de la zona euro (21 miembros desde la adhesión de Bulgaria el 1 de enero de 2026): historia, instituciones, perfiles de países, Rumanía y el euro, y una guía del viajero, con mapa en mosaico, cuestionario, glosario y pequeñas calculadoras locales. Sin almacenamiento, sin peticiones de red, sin permisos; el diario de viaje vive en memoria y se puede exportar/importar como JSON. Los hechos clave se volvieron a comprobar el 8 de octubre de 2026 con fuentes del BCE, la Comisión Europea y Eurostat; el resto del contenido es informativo. Licencia aún no declarada.
+AGORA es un atlas sin conexión, en un único archivo y en rumano, de la zona euro (21 miembros desde la adhesión de Bulgaria el 1 de enero de 2026): historia, instituciones, perfiles de países, Rumanía y el euro, y una guía del viajero, con mapa en mosaico, cuestionario, glosario y pequeñas calculadoras locales. Sin almacenamiento, sin peticiones de red, sin permisos; el diario de viaje vive en memoria y se puede exportar/importar como JSON. Los hechos clave se volvieron a comprobar el 8 de octubre de 2026 con fuentes del BCE, la Comisión Europea y Eurostat; el resto del contenido es informativo. Licencia: Apache-2.0.

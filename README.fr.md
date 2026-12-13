@@ -109,7 +109,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; il fonctionne sans 
 
 ## Licence
 
-La licence n'est pas encore déclarée.
+Apache-2.0 — voir [LICENSE](LICENSE).
 
 ## Auteur
 
@@ -117,4 +117,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-AGORA est un atlas hors ligne, en un seul fichier et en roumain, de la zone euro (21 membres depuis l'adhésion de la Bulgarie le 1er janvier 2026) : histoire, institutions, profils de pays, la Roumanie et l'euro, et un guide du voyageur, avec carte en mosaïque, quiz, glossaire et petits calculateurs locaux. Pas de stockage, pas de requêtes réseau, pas d'autorisations ; le journal de voyage vit en mémoire et peut être exporté/importé en JSON. Les faits essentiels ont été revérifiés le 8 octobre 2026 auprès de sources de la BCE, de la Commission européenne et d'Eurostat ; le reste du contenu est informatif. Licence non encore déclarée.
+AGORA est un atlas hors ligne, en un seul fichier et en roumain, de la zone euro (21 membres depuis l'adhésion de la Bulgarie le 1er janvier 2026) : histoire, institutions, profils de pays, la Roumanie et l'euro, et un guide du voyageur, avec carte en mosaïque, quiz, glossaire et petits calculateurs locaux. Pas de stockage, pas de requêtes réseau, pas d'autorisations ; le journal de voyage vit en mémoire et peut être exporté/importé en JSON. Les faits essentiels ont été revérifiés le 8 octobre 2026 auprès de sources de la BCE, de la Commission européenne et d'Eurostat ; le reste du contenu est informatif. Licence : Apache-2.0.

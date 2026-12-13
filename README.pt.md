@@ -109,7 +109,7 @@ Descarregue `index.html` e abra-o num navegador; funciona sem internet.
 
 ## Licença
 
-A licença ainda não está declarada.
+Apache-2.0 — ver [LICENSE](LICENSE).
 
 ## Autor
 
@@ -117,4 +117,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumo
 
-O AGORA é um atlas offline, num único ficheiro e em romeno, da zona euro (21 membros desde a adesão da Bulgária em 1 de janeiro de 2026): história, instituições, perfis de países, a Roménia e o euro, e um guia do viajante, com mapa em mosaico, questionário, glossário e pequenas calculadoras locais. Sem armazenamento, sem pedidos de rede, sem permissões; o diário de viagem vive em memória e pode ser exportado/importado como JSON. Os factos essenciais foram reverificados em 8 de outubro de 2026 com fontes do BCE, da Comissão Europeia e do Eurostat; o resto do conteúdo é informativo. Licença ainda não declarada.
+O AGORA é um atlas offline, num único ficheiro e em romeno, da zona euro (21 membros desde a adesão da Bulgária em 1 de janeiro de 2026): história, instituições, perfis de países, a Roménia e o euro, e um guia do viajante, com mapa em mosaico, questionário, glossário e pequenas calculadoras locais. Sem armazenamento, sem pedidos de rede, sem permissões; o diário de viagem vive em memória e pode ser exportado/importado como JSON. Os factos essenciais foram reverificados em 8 de outubro de 2026 com fontes do BCE, da Comissão Europeia e do Eurostat; o resto do conteúdo é informativo. Licença: Apache-2.0.

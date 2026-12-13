@@ -109,7 +109,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben; internet n�
 
 ## Licenc
 
-A licenc még nincs megadva.
+Apache-2.0 — lásd: [LICENSE](LICENSE).
 
 ## Szerző
 
@@ -117,4 +117,4 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-Az AGORA egy egyfájlos, offline, román nyelvű atlasz az euróövezetről (21 tag Bulgária 2026. január 1-jei csatlakozása óta): történelem, intézmények, országprofilok, Románia és az euró, valamint utazói útmutató, mozaiktérképpel, kvízzel, szójegyzékkel és kis helyi számolókkal. Nincs tárolás, nincsenek hálózati kérések, nincsenek engedélyek; az utazási napló a memóriában él, és JSON-ként exportálható/importálható. A legfontosabb tényeket 2026. október 8-án ellenőriztük újra az EKB, az Európai Bizottság és az Eurostat forrásai alapján; a további tartalom tájékoztató jellegű. A licenc még nincs megadva.
+Az AGORA egy egyfájlos, offline, román nyelvű atlasz az euróövezetről (21 tag Bulgária 2026. január 1-jei csatlakozása óta): történelem, intézmények, országprofilok, Románia és az euró, valamint utazói útmutató, mozaiktérképpel, kvízzel, szójegyzékkel és kis helyi számolókkal. Nincs tárolás, nincsenek hálózati kérések, nincsenek engedélyek; az utazási napló a memóriában él, és JSON-ként exportálható/importálható. A legfontosabb tényeket 2026. október 8-án ellenőriztük újra az EKB, az Európai Bizottság és az Eurostat forrásai alapján; a további tartalom tájékoztató jellegű. Licenc: Apache-2.0.
