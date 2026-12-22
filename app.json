@@ -18,13 +18,13 @@
     "agora.cmp",
     "agora.lang"
   ],
-  "sizeBytes": 1748519,
-  "sha256": "ba4ccba2a1fe17e08b2a7cb20b06270960409989c334be970f6cf39f6a510a24",
+  "sizeBytes": 1750957,
+  "sha256": "59312cdf616be4ecb5d952b7e1594894c6ad1c138e0372b1e91ec62281712300",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×20",
+      "script-src": "sha256×21",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "font-src": "'none'",
