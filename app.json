@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "agora",
   "name": "AGORA — Atlas al Zonei Euro",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "Atlas offline al zonei euro (21 de state, inclusiv Bulgaria din 1 ianuarie 2026): istorie, instituții (BCE, Eurogrup, MES), profiluri de țară, România și euro, comparator de state și ghid pentru călători. Date din aplicație (BCE, Comisia Europeană, Eurostat), verificate de autor la 8 octombrie 2026; Bulgaria reverificată la 27 octombrie 2026. Informativ, neoficial.",
   "egress": [],
   "permissions": [
@@ -18,8 +18,8 @@
     "agora.cmp",
     "agora.lang"
   ],
-  "sizeBytes": 1755951,
-  "sha256": "b5e81252a93717df480f10e1907671589cd929271d3860ded4e6e392832ace18",
+  "sizeBytes": 1756630,
+  "sha256": "4bdc1f74cea8d96a8d0c6d8e97d47a7b04af876926e6a237cb338b7ca022e938",
   "csp": {
     "present": true,
     "directives": {
